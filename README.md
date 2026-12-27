@@ -1,5 +1,3 @@
-[github.com/jalayoza90](https://github.com/jalayoza90)
-
 <div align="center">
 
 <!-- Animated Typing Header -->
