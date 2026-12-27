@@ -10,16 +10,16 @@
   Ahmedabad, India • Open to Global Relocation (New Zealand, UAE, Canada, Australia, Europe)
 </p>
 
-<!-- Social & Contact Badges -->
+<!-- Social & Contact Badges (100% Reliable Rendering) -->
 <p align="center">
   <a href="https://jalayoza.com" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-jalayoza.com-0F4C81?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/🌐_Portfolio-jalayoza.com-0F4C81?style=for-the-badge" alt="Portfolio" />
   </a>
   <a href="https://www.linkedin.com/in/jalay-oza-475b0227/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Jalay_Oza-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/in_LinkedIn-Jalay_Oza-0A66C2?style=for-the-badge" alt="LinkedIn" />
   </a>
   <a href="mailto:jalayoza@gmail.com">
-    <img src="https://img.shields.io/badge/Email-jalayoza@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/✉️_Email-jalayoza%40gmail.com-D14836?style=for-the-badge" alt="Email" />
   </a>
   <img src="https://komarev.com/ghpvc/?username=jalayoza90&label=Profile%20Views&color=0F4C81&style=for-the-badge" alt="Profile Views" />
 </p>
@@ -33,7 +33,7 @@
 I am a **Senior Technical Lead and Solution Architect** with **16+ years of software engineering experience**, including **8+ years specializing in Angular, React, TypeScript, and modern full-stack architectures**. Currently leading engineering delivery at **BDO**, I design and scale enterprise Direct & Indirect Tax Compliance and Private Client Services (PCS) platforms.
 
 - 🔭 **Currently Leading:** Enterprise financial & tax compliance platforms with multi-level RBAC, interactive dashboards, and modular UI systems at **BDO**
-- 🤖 **AI & Agentic Workflows:** Building **Model Context Protocol (MCP)** servers/clients, OpenAI API integrations, and AI-accelerated engineering workflows (**Claude Code, GitHub Copilot, Cursor**)
+- 🤖 **AI & Agentic Workflows:** Building **Model Context Protocol (MCP)** servers/clients, LLM integrations, and AI-accelerated engineering workflows (**Claude Code, GitHub Copilot, Cursor**)
 - ⚡ **Performance Obsessed:** Driving Core Web Vitals (**LCP, INP, CLS**), bundle optimization, lazy loading, OnPush change detection, and Angular Signals
 - 🎓 **Mentorship & Community:** Mentoring engineering teams and leading advanced Angular architecture training
 - 💬 **Ask Me About:** Enterprise Frontend Architecture, Angular, React, Next.js, TypeScript, Node.js, AWS, and MCP Servers
@@ -56,15 +56,15 @@ I am a **Senior Technical Lead and Solution Architect** with **16+ years of soft
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Express.js](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_APIs-02569B?style=for-the-badge&logo=fastapi&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_APIs-02569B?style=for-the-badge&logo=postman&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
-![Microsoft SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
 
 #### **AI, Cloud & DevOps**
-![OpenAI](https://img.shields.io/badge/MCP_%26_OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+![MCP & AI Agents](https://img.shields.io/badge/🤖_MCP_%26_AI_Agents-412991?style=for-the-badge)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
 ![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?style=for-the-badge&logo=azuredevops&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
@@ -86,10 +86,10 @@ I am a **Senior Technical Lead and Solution Architect** with **16+ years of soft
 ### 📊 GitHub Activity & Stats
 
 <div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=jalayoza90&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="Jalay's GitHub Stats" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jalayoza90&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img height="175em" src="https://github-readme-stats-fast.vercel.app/api?username=jalayoza90&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="Jalay's GitHub Stats" />
+  <img height="175em" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=jalayoza90&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=jalayoza90&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=jalayoza90&theme=tokyo-night&hide_border=true&area=true" alt="Jalay's GitHub Contribution Graph" />
 </div>
