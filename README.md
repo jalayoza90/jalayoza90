@@ -7,14 +7,13 @@
 
 <p align="center">
   <strong>Senior Technical Lead | Frontend & Full-Stack Architect | AI Agent & MCP Engineer</strong><br>
-  Ahmedabad, India • Open to Global Relocation (New Zealand, UAE, Canada, Australia, Europe)
+  Ahmedabad, India • Open to Global Relocation (New Zealand, UAE, Canada, Australia, Europe) <a href="https://jalayoza.com/" target="_blank">
+   Portfolio
+  </a>
 </p>
 
 <!-- Social & Contact Badges (100% Reliable Rendering) -->
 <p align="center">
-  <a href="https://jalayoza.com/" target="_blank">
-  <img src="https://img.shields.io/badge/🌐_PORTFOLIO-JALAYOZA.COM-FF4500?style=for-the-badge&color=FF5722&labelColor=1E293B" alt="Portfolio" />
-</a>
   <a href="https://www.linkedin.com/in/jalay-oza-475b0227/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
@@ -63,7 +62,6 @@ I am a **Senior Technical Lead and Solution Architect** with **16+ years of soft
 ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
 
 #### **AI, Cloud & DevOps**
-![MCP & AI Agents](https://img.shields.io/badge/🤖_MCP_%26_AI_Agents-412991?style=for-the-badge)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
 ![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?style=for-the-badge&logo=azuredevops&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
