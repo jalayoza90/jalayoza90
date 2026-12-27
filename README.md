@@ -12,8 +12,8 @@
 
 <!-- Social & Contact Badges (100% Reliable Rendering) -->
 <p align="center">
-  <a href="https://jalayoza.com" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-0F4C81?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
+  <a href="https://jalayoza.com/" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-jalayoza.com-0F4C81?style=for-the-badge&logo=internetarchive&logoColor=white" alt="Portfolio" />
   </a>
   <a href="https://www.linkedin.com/in/jalay-oza-475b0227/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
