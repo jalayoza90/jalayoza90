@@ -13,13 +13,13 @@
 <!-- Social & Contact Badges (100% Reliable Rendering) -->
 <p align="center">
   <a href="https://jalayoza.com" target="_blank">
-    <img src="https://img.shields.io/badge/🌐_Portfolio-jalayoza.com-0F4C81?style=for-the-badge" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/Portfolio-0F4C81?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
   </a>
   <a href="https://www.linkedin.com/in/jalay-oza-475b0227/" target="_blank">
-    <img src="https://img.shields.io/badge/in_LinkedIn-Jalay_Oza-0A66C2?style=for-the-badge" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:jalayoza@gmail.com">
-    <img src="https://img.shields.io/badge/✉️_Email-jalayoza%40gmail.com-D14836?style=for-the-badge" alt="Email" />
+    <img src="https://img.shields.io/badge/Email_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <img src="https://komarev.com/ghpvc/?username=jalayoza90&label=Profile%20Views&color=0F4C81&style=for-the-badge" alt="Profile Views" />
 </p>
